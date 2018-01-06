@@ -4,5 +4,5 @@
 * [Authentication][authentication]
 
 [home]: https://github.com/laurel-stratoscale/hello-world/wiki/Home
-[getstarted]: https://github.com/laurel-stratoscale/hello-world/wiki/Getting%20%Started
+[getstarted]: https://github.com/laurel-stratoscale/hello-world/wiki/Getting%20Started
 [authentication]: https://github.com/laurel-stratoscale/hello-world/wiki/Authentication
