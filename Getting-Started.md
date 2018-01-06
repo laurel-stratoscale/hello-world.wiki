@@ -2,4 +2,4 @@
 
 ## Base URL
 
-http://www.example.com/`{account_id}`
+`http://www.example.com/{account_id}`
